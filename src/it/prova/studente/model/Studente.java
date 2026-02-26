@@ -75,6 +75,13 @@ public class Studente {
         return false;
     }
 
+
+    /**
+     * La funzione prende in input un array di Studenti e verifica quanti di questi hanno lo stesso
+     * nome e lo stesso cognome. Alla fine restituisce il numero di omonimi trovati.
+     * @param corso array di Studente
+     * @return int
+     */
     public int quantiSonoOmonimi(Studente[] corso){
         int contatore = 0;
         for(Studente elemento: corso){
@@ -85,10 +92,17 @@ public class Studente {
         return contatore;
     }
 
+
+    /**
+     * La funzione prende in input un array di Studenti e conta quanti hanno una media uguale o superiore
+     * alla sufficienza. Ritorna il numero di Studenti con media superiore al 6.
+     * @param corso array di Studente
+     * @return int
+     */
     public static int quantiMediaSopraSufficienza(Studente[] corso){
         int contatore = 0;
         for(Studente elemento: corso){
-            if(elemento.getMediaScolastica() > 6){
+            if(elemento.getMediaScolastica() >= 6){
                 contatore += 1;
             }
         }
